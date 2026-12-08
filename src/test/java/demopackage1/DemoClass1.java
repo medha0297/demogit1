@@ -6,6 +6,8 @@ public class DemoClass1 {
 		System.out.println("some changes are done.");
 		System.out.println("edited in github");
 		System.out.println("edited 2 in github");
+		System.out.println("changes locally");
+		
 	}
 
 }
